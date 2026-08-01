@@ -15,4 +15,4 @@
 </p>
 
 <br />
-Atualmente: [Brawl Arena](https://brawl.ascendgames.com.br) — torneios e comunidade para jogar junto.
+Atualmente: https://brawl.ascendgames.com.br — torneios e comunidade para jogar junto.
